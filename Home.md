@@ -1,0 +1,1 @@
+Welcome to the taiga696 wiki!
